@@ -9,7 +9,7 @@ Otvaranje pull request-a je sredina procesa, a ne kraj. Način na koji se nosiš
    - **Greška u formatiranju ili linteru:** pokreni formatter ili linter lokalno i pošalji rezultat kao commit.
    - **Test koji si menjao ne prolazi:** popravi ga lokalno i ponovo pošalji izmene.
    - **Nepovezan test ne prolazi** i na podrazumevanoj grani, ili posao deluje nestabilno (istek vremena, mrežne greške): napiši komentar i dodaj link ka istom neuspehu na drugom mestu. Ne pokušavaj da popravljaš nepovezane probleme u svom PR-u, osim ako se to od tebe ne zatraži.
-3. Pošalji ispravke kao nove commit-e, osim ako projekat traži da ih spojiš ([kako da spojiš commit-e](../faq.md#the-maintainer-asked-me-to-squash-my-commits-how-do-i-do-that)).
+3. Pošalji ispravke kao nove commit-e, osim ako projekat traži da ih spojiš ([kako da spojiš commit-e](../faq.md#the-maintainer-asked-me-to-squash-my-commits-how-do-i-do-that), na engleskom).
 
 Mnogi projekti zahtevaju da održavalac odobri CI pokretanja za saradnike koji prvi put doprinose. Ako provere kažu „awaiting approval” („čeka se odobrenje”), to je uobičajeno: sačekaj.
 
@@ -64,4 +64,4 @@ Ljubazan i konstruktivan odgovor na zatvoren pull request i dalje ostavlja dobar
 - [ ] Zadržao sam uzak opseg izmena u pull request-u.
 - [ ] Javio sam se ljubazno i najviše jednom nedeljno.
 
-Dalje: [Nastavi dalje](../09-keep-going.md) (na engleskom)
+Nazad: [Komunikacija sa održavaocima projekta](07-communication.md) · Dalje: [Nastavi dalje](../09-keep-going.md) (na engleskom)
